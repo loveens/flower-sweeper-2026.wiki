@@ -1,6 +1,3 @@
-Welcome to the flower-sweeper-2026 wiki!
-
-
 Definitions for reference:
 
 * **Variant** - a variation in the sprite of the structure not controlled by the player. Is selected randomly when a certain structure is placed. Can't be clean sweeped in vanilla game without Clean Sweeper Expanded mod. Examples: default potted succulent has 5 variants. 
